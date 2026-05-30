@@ -1,5 +1,2 @@
 Version 1
-only meir can see
-ccccc
-ccccc
-ccccc
+only meir1 can see
